@@ -1,0 +1,18 @@
+test_adaptive_cheap (test_simulator.ModelTests.test_adaptive_cheap) ... ok
+test_cooldown (test_simulator.ModelTests.test_cooldown) ... ok
+test_expensive_rejected (test_simulator.ModelTests.test_expensive_rejected) ... ok
+test_full_local (test_simulator.ModelTests.test_full_local) ... ok
+test_no_useless_final_migration (test_simulator.ModelTests.test_no_useless_final_migration) ... ok
+test_static (test_simulator.ModelTests.test_static) ... ok
+test_swap_and_cost (test_simulator.ModelTests.test_swap_and_cost) ... ok
+test_tie (test_simulator.ModelTests.test_tie) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK
+351 actual simulator runs; 2509 histogram rows
+Re-run reproduced identical SHA-256 hashes for all four result CSV files.
+All 351 runs passed histogram count/time, page move and migration byte accounting checks.
+
+Final packaging recheck: all eight unit tests passed, all 351 runs completed, and SHA-256 hashes of the four result CSVs matched the original package. This is automated environment validation, not independent student validation.

@@ -1,0 +1,6 @@
+# AI-use disclosure (review before submission)
+ChatGPT assisted with topic selection, the design of a serial two-tier model and the adaptive heuristic, generation of Python source, configuration, tests, plotting scripts, report and presentation drafts. It also located public related-work references. The supplied code was executed in the ChatGPT environment: eight unit tests passed, and 351 simulator runs produced the included CSVs and figures. These are simulated results, not hardware measurements.
+
+The automated checks verify timing/accounting on small known traces, static placement, a full-local tier, expensive migration rejection, cooldown, tie handling, and absence of a final useless migration. Runtime invariants check capacity and demand-plus-migration time conservation. These checks do not constitute independent student validation or a proof of correctness for all inputs.
+
+Before submission, I need to run `python run_all.py` locally, inspect the code and trace assumptions, reproduce a hand-calculated test, check the CSV/plot correspondence, and read the referenced sources. I will update this note to record what I actually verified, modified or rejected. No independent student verification is claimed in this draft.
